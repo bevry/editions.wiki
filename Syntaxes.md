@@ -31,9 +31,11 @@ Here are syntaxes that people have used.
 ## Proposals
 
 - `await`
+- `decorators`
 
 ## Enhancements
 
+- `jsx`
 - `flow type inline` - for [flow type](http://flowtype.org) inline syntax, `let greeting:string = 'hello'`
 - `flow type comments` - for [flow type](http://flowtype.org) comment syntax, `let greeting /*:string*/ = 'hello'`
 
