@@ -33,7 +33,7 @@ Here are syntaxes that people have used.
 - `await`
 - `decorators`
 
-## Enhancements
+## Custom
 
 - `jsx`
 - `flow type inline` - for [flow type](http://flowtype.org) inline syntax, `let greeting:string = 'hello'`
