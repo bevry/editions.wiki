@@ -10,7 +10,7 @@ Here are syntaxes that people have used.
 - `require` - for `require`/`module.exports` module syntax
 - `import` - for `import`/`export` module syntax
 
-## ESNext Features
+## Features
 
 - `arrows`
 - `classes`
