@@ -10,7 +10,7 @@ Here are syntaxes that people have used.
 - `require` - for `require`/`module.exports` module syntax
 - `import` - for `import`/`export` module syntax
 
-## Features
+## ESNext Features
 
 - `arrows`
 - `classes`
@@ -30,8 +30,8 @@ Here are syntaxes that people have used.
 
 ## Enhancements
 
-- `flow type` - for [flow type](http://flowtype.org) syntax
-- `flow type comments` - for [flow type](http://flowtype.org) comments
+- `flow type inline` - for [flow type](http://flowtype.org) inline syntax, e.g. `let greeting:string = 'hello'`
+- `flow type comments` - for [flow type](http://flowtype.org) comment syntax, .e.g `let greeting /*:string*/ = 'hello'`
 
 ## Languages
 
