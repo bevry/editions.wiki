@@ -30,8 +30,8 @@ Here are syntaxes that people have used.
 
 ## Enhancements
 
-- `flow type inline` - for [flow type](http://flowtype.org) inline syntax, e.g. `let greeting:string = 'hello'`
-- `flow type comments` - for [flow type](http://flowtype.org) comment syntax, .e.g `let greeting /*:string*/ = 'hello'`
+- `flow type inline` - for [flow type](http://flowtype.org) inline syntax, `let greeting:string = 'hello'`
+- `flow type comments` - for [flow type](http://flowtype.org) comment syntax, `let greeting /*:string*/ = 'hello'`
 
 ## Languages
 
