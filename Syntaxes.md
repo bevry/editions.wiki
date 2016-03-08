@@ -28,6 +28,10 @@ Here are syntaxes that people have used.
 - `promises`
 - `reflect`
 
+## Proposals
+
+- `await`
+
 ## Enhancements
 
 - `flow type inline` - for [flow type](http://flowtype.org) inline syntax, `let greeting:string = 'hello'`
