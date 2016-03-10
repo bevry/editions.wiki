@@ -99,7 +99,7 @@ package.json:
 
 ``` json
 {
-  "main": "es2015/index.js",
+  "main": "es5/index.js",
   "editions": [
     {
       "description": "Source + CoffeeScript + Require",
