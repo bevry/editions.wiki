@@ -104,11 +104,11 @@ Editions go inside the `editions` property of your `package.json` file, which is
 {
   "editions": [
     {
-      "description": "Source Code + ESNext + Require + Flow Type Comments",
+      "description": "Source + ESNext + Require + Flow Type Comments",
       "entry": "source/index.js",
       "syntaxes": ["javascript", "esnext", "require", "arrows", "const", "let", "destructuring", "flow type comments"]
     }, {
-      "description": "Babel Compiled Code + ES2015 + Require",
+      "description": "Babel Compiled + ES2015 + Require",
       "entry": "es2015/index.js",
       "syntaxes": ["javascript", "es2015", "require"]
     }
@@ -165,16 +165,16 @@ If producers wish to inform consumers of the editions they provide, they can uti
 > ## Editions
 > 
 > - `require('project')` aliases `require('project/es2015')`
-> - `require('project/source')` is Source Code + [ESNext](https://babeljs.io/docs/learn-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html) + [Flow Type](http://flowtype.org) [Comments](http://flowtype.org/blog/2015/02/20/Flow-Comments.html)
-> - `require('project/es2015')` is [Babel](http://babel.io) Compiled Code + [ES2015](http://babeljs.io/docs/plugins/preset-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html)
+> - `require('project/source')` is Source + [ESNext](https://babeljs.io/docs/learn-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html) + [Flow Type](http://flowtype.org) [Comments](http://flowtype.org/blog/2015/02/20/Flow-Comments.html)
+> - `require('project/es2015')` is [Babel](http://babel.io) Compiled + [ES2015](http://babeljs.io/docs/plugins/preset-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html)
 
 Or when utilising the autoloader:
 
 > ## Editions
 > 
 > - `require('project')` aliases `require('project/index.js')` which uses [editions](https://github.com/bevry/editions) to automatically select the correct edition for the consumers environment
-> - `require('project/source')` is Source Code + [ESNext](https://babeljs.io/docs/learn-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html) + [Flow Type](http://flowtype.org) [Comments](http://flowtype.org/blog/2015/02/20/Flow-Comments.html)
-> - `require('project/es2015')` is [Babel](http://babel.io) Compiled Code + [ES2015](http://babeljs.io/docs/plugins/preset-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html)
+> - `require('project/source')` is Source + [ESNext](https://babeljs.io/docs/learn-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html) + [Flow Type](http://flowtype.org) [Comments](http://flowtype.org/blog/2015/02/20/Flow-Comments.html)
+> - `require('project/es2015')` is [Babel](http://babel.io) Compiled + [ES2015](http://babeljs.io/docs/plugins/preset-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html)
 
 ## More?
 
