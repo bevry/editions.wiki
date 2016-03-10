@@ -17,26 +17,14 @@ package.json:
   "main": "es2015/index.js",
   "editions": [
     {
-      "description": "JavaScript + ESNext + Require",
+      "description": "Source + ESNext + Require",
       "entry": "source/index.js",
-      "syntaxes": [
-        "javascript",
-        "esnext",
-        "require",
-        "arrows",
-        "const",
-        "let",
-        "destructuring"
-      ]
+      "syntaxes": ["javascript", "esnext", "require", "arrows", "const", "let", "destructuring"]
     },
     {
-      "description": "JavaScript + ES2015 + Require",
+      "description": "Babel Compiled + ES2015 + Require",
       "entry": "es2015/index.js",
-      "syntaxes": [
-        "javascript",
-        "es2015",
-        "require"
-      ]
+      "syntaxes": ["javascript", "es2015", "require"]
     }
   ]
 }
@@ -72,26 +60,14 @@ package.json:
   "jsnext:main": "source/index.js",
   "editions": [
     {
-      "description": "JavaScript + ESNext + Import",
+      "description": "Source + ESNext + Import",
       "entry": "source/index.js",
-      "syntaxes": [
-        "javascript",
-        "esnext",
-        "import",
-        "arrows",
-        "const",
-        "let",
-        "destructuring"
-      ]
+      "syntaxes": ["javascript", "esnext", "import", "arrows", "const", "let", "destructuring"]
     },
     {
-      "description": "JavaScript + ES2015 + Require",
+      "description": "Babel Compiled + ES2015 + Require",
       "entry": "es2015/index.js",
-      "syntaxes": [
-        "javascript",
-        "es2015",
-        "require"
-      ]
+      "syntaxes": ["javascript", "es2015", "require"]
     }
   ]
 }
@@ -126,20 +102,16 @@ package.json:
   "main": "es2015/index.js",
   "editions": [
     {
-      "description": "CoffeeScript + Require",
+      "description": "Source + CoffeeScript + Require",
       "entry": "source/index.coffee",
       "syntaxes": [
         "coffeescript"
       ]
     },
     {
-      "description": "JavaScript + ES2015 + Require",
+      "description": "Compiled + ES2015 + Require",
       "entry": "es2015/index.js",
-      "syntaxes": [
-        "javascript",
-        "es2015",
-        "require"
-      ]
+      "syntaxes": ["javascript", "es2015", "require"]
     }
   ]
 }
