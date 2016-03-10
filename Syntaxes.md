@@ -1,16 +1,24 @@
 Here are syntaxes that people have used.
 
-## Versions
+## Languages
+
+- `javascript` - for javascript
+- `coffeescript` - for [coffeescript](http://coffeescript.org)
+- `typescript` - for [typescript](http://www.typescriptlang.org)
+
+## JavaScript
+
+### Versions
 
 - `esnext` - for anything newer than the babel 2015 preset
 - `es2015` - for the babel 2015 preset
 
-## Modules
+### Modules
 
 - `require` - for `require`/`module.exports` module syntax
 - `import` - for `import`/`export` module syntax
 
-## Features
+### Features
 
 - `arrows`
 - `classes`
@@ -28,18 +36,13 @@ Here are syntaxes that people have used.
 - `promises`
 - `reflect`
 
-## Proposals
+### Proposals
 
 - `await`
 - `decorators`
 
-## Custom
+### Custom
 
 - `jsx`
 - `flow type inline` - for [flow type](http://flowtype.org) inline syntax, `let greeting:string = 'hello'`
 - `flow type comments` - for [flow type](http://flowtype.org) comment syntax, `let greeting /*:string*/ = 'hello'`
-
-## Languages
-
-- `coffeescript` - for [coffeescript](http://coffeescript.org)
-- `typescript` - for [typescript](http://www.typescriptlang.org)
