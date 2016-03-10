@@ -153,6 +153,10 @@ If consumers who are informed about the editions of the package wish to include 
 require('your-package/the-edition-entry')
 ```
 
+### Browser Edition
+
+No special configuration is needed for things like browserify, webpack, and rollup, they will already work with any of the existing configurations above. However as a producer you may desire to specify exactly which loaders should use which editions; this is entirely possible! and another reason why editions are awesome! The [editions examples page](https://github.com/bevry/editions/wiki/Examples) goes into more detail.
+
 
 ## Displaying Editions
 
