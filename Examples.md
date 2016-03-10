@@ -109,9 +109,9 @@ package.json:
       ]
     },
     {
-      "description": "Compiled + ES2015 + Require",
-      "entry": "es2015/index.js",
-      "syntaxes": ["javascript", "es2015", "require"]
+      "description": "Compiled + ES5 + Require",
+      "entry": "es5/index.js",
+      "syntaxes": ["javascript", "ES5", "require"]
     }
   ]
 }
