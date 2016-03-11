@@ -1,4 +1,4 @@
-Welcome to the wiki of [editions](https://github.com/bevry/editions) — the best way to produce and consume packages you care about by producing them beautifully and consuming them perfectly.
+Welcome to the wiki of [editions](https://github.com/bevry/editions). Editions are the best way to produce and consume packages you care about. With editions you can produce packages beautifully, and consume packages perfectly.
 
 
 ## Why Editions
