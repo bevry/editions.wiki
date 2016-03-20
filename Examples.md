@@ -28,7 +28,7 @@ package.json:
     }
   ],
   "scripts": {
-    "compile": ""babel ./source --out-dir ./es2015 --presets es2015"
+    "compile": "babel ./source --out-dir ./es2015 --presets es2015"
   },
   "devDependencies": {
     "babel-cli": "^6.6.5",
@@ -81,7 +81,7 @@ package.json:
     }
   ],
   "scripts": {
-    "compile": ""babel ./source --out-dir ./es2015 --presets es2015"
+    "compile": "babel ./source --out-dir ./es2015 --presets es2015"
   },
   "devDependencies": {
     "babel-cli": "^6.6.5",
@@ -135,7 +135,7 @@ package.json:
     }
   ],
   "scripts": {
-    "compile": ""coffee -co ./es5 ./source"
+    "compile": "coffee -co ./es5 ./source"
   },
   "devDependencies": {
     "coffee-script": "^1.10.0"
