@@ -199,7 +199,7 @@ No special configuration is needed for things like browserify, webpack, and roll
 
 ## Displaying Editions
 
-If producers wish to inform consumers of the editions they provide, they can utilise [projectz](https://github.com/bevry/projectz) to turn `<!-- EDITIONS -->` within your `README.md` into information about your editions. For the example earlier, it would look something like:
+If producers wish to inform consumers of the editions they provide, they can utilise [projectz](https://github.com/bevry/projectz) to turn `<!-- INSTALL -->` within your `README.md` into information about your editions. For the example earlier, it would look something like:
 
 > ## Editions
 > 
