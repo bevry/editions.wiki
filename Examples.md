@@ -26,7 +26,14 @@ package.json:
       "entry": "es2015/index.js",
       "syntaxes": ["javascript", "es2015", "require"]
     }
-  ]
+  ],
+  "scripts": {
+    "compile": ""babel ./source --out-dir ./es2015 --presets es2015"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.6.5",
+    "babel-preset-es2015": "^6.6.0"
+  }
 }
 ```
 
@@ -44,7 +51,10 @@ package.json:
 ``` json
 {
   "main": "index.js",
-  "browser": "es2015/index.js"
+  "browser": "es2015/index.js",
+  "dependencies": {
+    "editions": "^1.0.0"
+  }
 }
 ```
 
@@ -56,8 +66,8 @@ package.json:
 ``` json
 {
   "main": "es2015/index.js",
-  "browser": "es2015/index.js",
   "jsnext:main": "source/index.js",
+  "browser": "es2015/index.js",
   "editions": [
     {
       "description": "Source + ESNext + Import",
@@ -69,7 +79,14 @@ package.json:
       "entry": "es2015/index.js",
       "syntaxes": ["javascript", "es2015", "require"]
     }
-  ]
+  ],
+  "scripts": {
+    "compile": ""babel ./source --out-dir ./es2015 --presets es2015"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.6.5",
+    "babel-preset-es2015": "^6.6.0"
+  }
 }
 ```
 
@@ -86,8 +103,11 @@ package.json:
 ``` json
 {
   "main": "index.js",
+  "jsnext:main": "source/index.js",
   "browser": "es2015/index.js",
-  "jsnext:main": "source/index.js"
+  "dependencies": {
+    "editions": "^1.0.0"
+  }
 }
 ```
 
@@ -113,24 +133,12 @@ package.json:
       "entry": "es5/index.js",
       "syntaxes": ["javascript", "ES5", "require"]
     }
-  ]
-}
-```
-
-
-### With Editions Loader
-
-index.js:
-
-``` javascript
-module.exports = require('editions').requirePackage(__dirname, require)
-```
-
-package.json:
-
-``` json
-{
-  "main": "index.js",
-  "browser": "es2015/index.js"
+  ],
+  "scripts": {
+    "compile": ""coffee -co ./es5 ./source"
+  },
+  "devDependencies": {
+    "coffee-script": "^1.10.0"
+  }
 }
 ```
