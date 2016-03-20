@@ -166,7 +166,7 @@ If you also have a binary file like `some-edition/bin.js`, you can also autoload
 
 1. Set the `package.json` property `bin` to our bin loader script `bin.js`
 
-  `` json
+  ``` json
   {
     "bin": "bin.js"
   }
