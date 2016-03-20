@@ -142,8 +142,47 @@ If producers only want one edition to be used by default, they can specify the d
 If producers want consumers to automatically load the best edition for their particular environment, they can:
 
 1. Install this package via `npm install --save editions`
-2. Create a `index.js` loader script that uses this package's auto loader script: `module.exports = require('editions').requirePackage(__dirname, require)`
-3. Set the `package.json` property `main` to our loader script `index.js`
+2. Create a `index.js` loader script that uses this package's auto loader script:
+
+  ``` javascript
+  module.exports = require('editions').requirePackage(__dirname, require)
+  ```
+
+3. Set the `package.json` property `main` to our loader script `index.js` via:
+
+  ```
+  {
+    "main": "index.js"
+  }
+  ```
+
+If you also have a binary file like `some-edition/bin.js`, you can also autoload it via:
+
+1. Create a `bin.js` loader script that uses this package's auto loader script:
+
+  ``` javascript
+  module.exports = require('editions').requirePackage(__dirname, require, 'bin.js')
+  ```
+
+1. Set the `package.json` property `bin` to our bin loader script `bin.js`
+
+  `` json
+  {
+    "bin": "bin.js"
+  }
+  ```
+
+If you also have a test file, like `some-edition/test.js`, you can also autoload it via:
+
+1. Set the `package.json` property `scripts.test` via:
+
+  ``` json
+  {
+    "scripts": {
+      "test": "node --harmony -e \"require('editions').requirePackage(process.cwd(), require, 'test.js')\""
+    }
+  }
+  ```
 
 ### Manual Edition
 
