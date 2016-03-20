@@ -12,6 +12,8 @@ Here are syntaxes that people have used.
 
 - `esnext` - for anything newer than the babel 2015 preset
 - `es2015` - for the babel 2015 preset
+- `es5` - for code that will run in node 0.10 and IE8 (no feature syntaxes)
+
 
 ### Modules
 
