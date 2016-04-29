@@ -24,19 +24,20 @@ Here are syntaxes that people have used.
 
 - `arrows`
 - `classes`
-- `destructuring`
-- `template strings`
-- `let`
-- `const`
-- `rest`
-- `spread`
 - `defaults`
+- `destructuring`
+- `const`
+- `let`
 - `forof`
 - `generators`
-- `symbols`
+- `getset`
 - `proxies`
 - `promises`
 - `reflect`
+- `rest`
+- `spread`
+- `symbols`
+- `template strings`
 
 ### Proposals
 
