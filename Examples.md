@@ -1,5 +1,6 @@
 This page lists various edition setups you could use.
 
+[Existing projects.](https://www.npmjs.com/browse/depended/editions)
 
 ## Glossary
 
