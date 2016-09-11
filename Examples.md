@@ -1,13 +1,10 @@
 This page lists various edition setups you could use.
 
-[Existing projects.](https://www.npmjs.com/browse/depended/editions)
+[Existing projects using official edition autoloader.](https://www.npmjs.com/browse/depended/editions)
 
-## Glossary
+[Fields glossary.](https://github.com/bevry/editions/wiki/Fields)
 
-- `jsnext:main` is used for [rollup](http://rollupjs.org), and should exist if you have an edition to point to that has standard (no custom) esnext features and uses the `import` syntax - [details](https://github.com/rollup/rollup/wiki/jsnext:main)
-
-- `browser` is used for [browserify](http://browserify.org), and should exist if you have an edition to point to that targets older environments (such as es2015) and uses the `require` syntax - [details](https://github.com/substack/node-browserify#browser-field)
-
+[Eventually making this interactive is the goal.](https://github.com/bevry/editions/issues/15)
 
 ## JavaScript + ESNext + Require
 
