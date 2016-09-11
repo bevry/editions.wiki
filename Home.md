@@ -196,7 +196,7 @@ require('your-package/the-edition-entry')
 
 ### Browser Edition
 
-No special configuration is needed for things like browserify, webpack, and rollup, they will already work with any of the existing configurations above. However as a producer you may desire to specify exactly which loaders should use which editions; this is entirely possible! and another reason why editions are awesome! The [editions examples page](https://github.com/bevry/editions/wiki/Examples) goes into more detail.
+No special configuration is needed for things like browserify, webpack, and rollup, they will already work with any of the existing configurations above. However as a producer you may desire to specify exactly which loaders should use which editions; this is entirely possible! and another reason why editions are awesome! Learn more about supporting different targets and bundlers via [Fields](https://github.com/bevry/editions/wiki/Fields) or via [Examples](https://github.com/bevry/editions/wiki/Examples).
 
 
 ## Displaying Editions
@@ -217,9 +217,12 @@ Or when utilising the autoloader:
 > - `require('project/source')` is Source + [ESNext](https://babeljs.io/docs/learn-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html) + [Flow Type](http://flowtype.org) [Comments](http://flowtype.org/blog/2015/02/20/Flow-Comments.html)
 > - `require('project/es2015')` is [Babel](http://babel.io) Compiled + [ES2015](http://babeljs.io/docs/plugins/preset-es2015/) + [Require](https://nodejs.org/dist/latest-v5.x/docs/api/modules.html)
 
+
 ## More?
 
-[Check out existing packages that use the autoloader.](https://www.npmjs.com/browse/depended/editions)
+[Check out existing packages that use the official autoloader.](https://www.npmjs.com/browse/depended/editions)
+
+[Check out how editions fits in with existing fields and bundlers such as rollup.](https://github.com/bevry/editions/wiki/Fields)
 
 [Check out some example editions setups for your inspiration.](https://github.com/bevry/editions/wiki/Examples)
 
