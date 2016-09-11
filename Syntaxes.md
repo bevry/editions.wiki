@@ -17,8 +17,8 @@ Here are syntaxes that people have used.
 
 ### Modules
 
-- `require` - for `require`/`module.exports` module syntax
-- `import` - for `import`/`export` module syntax
+- `import` - for `import`/`export` module syntax, aka the CommonJS/Node Module System
+- `require` - for `require`/`module.exports` module syntax, aka the ES/ES6/JS Module System
 
 ### Features
 
