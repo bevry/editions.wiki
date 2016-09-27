@@ -1,6 +1,6 @@
 Welcome to the wiki of [editions](https://github.com/bevry/editions). Editions are the best way to produce and consume the JavaScript packages you care about. With editions you can produce packages beautifully, and consume packages perfectly.
 
-**Update:** @balupton just gave a talk a about editions! Slides here: https://balupton.com/elegant
+[Watch the talk.](https://youtu.be/IAB8_UlcNWI)
 
 
 ## Why Editions
