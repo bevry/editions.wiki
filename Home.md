@@ -2,6 +2,8 @@ Welcome to the wiki of [editions](https://github.com/bevry/editions). Editions a
 
 **[Watch the talk.](https://youtu.be/IAB8_UlcNWI)**
 
+<a href="https://youtu.be/IAB8_UlcNWI"><img width="855" alt="Talk Thumbnail" src="https://user-images.githubusercontent.com/61148/35380794-40094af4-01f5-11e8-8123-71a8dd2f17b4.png"></a>
+
 
 ## Why Editions
 
