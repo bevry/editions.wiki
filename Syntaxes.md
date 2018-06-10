@@ -23,25 +23,25 @@ Here are syntaxes that people have used.
 ### Features
 
 - `arrows`
+- `await`
 - `classes`
+- `const`
 - `defaults`
 - `destructuring`
-- `const`
-- `let`
 - `forof`
 - `generators`
 - `getset`
-- `proxies`
-- `promises`
-- `set`
+- `let`
 - `map`
+- `promises`
+- `proxies`
 - `reflect`
 - `rest`
+- `set`
+- [`shorthand`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions)
 - `spread`
 - `symbols`
-- `await`
 - `template strings`
-- [`shorthand`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions)
 
 ### Proposals
 
