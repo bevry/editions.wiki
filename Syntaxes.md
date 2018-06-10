@@ -37,12 +37,12 @@ Here are syntaxes that people have used.
 - `rest`
 - `spread`
 - `symbols`
+- `await`
 - `template strings`
 - [`shorthand`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions)
 
 ### Proposals
 
-- `await`
 - `decorators`
 
 ### Custom
