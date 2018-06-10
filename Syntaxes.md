@@ -33,6 +33,8 @@ Here are syntaxes that people have used.
 - `getset`
 - `proxies`
 - `promises`
+- `set`
+- `map`
 - `reflect`
 - `rest`
 - `spread`
