@@ -150,6 +150,7 @@ If producers want consumers to automatically load the best edition for their par
 1. Create a `index.js` loader script that uses this package's auto loader script:
 
   ``` javascript
+  /** @type {typeof import("./source/index.js") } */
   module.exports = require('editions').requirePackage(__dirname, require)
   ```
 
@@ -167,6 +168,7 @@ If you also have a binary file like `some-edition/bin.js`, you can also autoload
 
   ``` javascript
   #!/usr/bin/env node
+  /** @type {typeof import("./source/bin.js") } */
   module.exports = require('editions').requirePackage(__dirname, require, 'bin.js')
   ```
 
@@ -186,6 +188,26 @@ If you also have a test file, like `some-edition/test.js`, you can also autoload
   {
     "scripts": {
       "test": "node --harmony -e \"require('editions').requirePackage(process.cwd(), require, 'test.js')\""
+    }
+  }
+  ```
+
+Or use the same technique as earlier:
+
+1. Create a `test.js` loader script that uses this package's auto loader script:
+
+  ``` javascript
+  #!/usr/bin/env node
+  /** @type {typeof import("./source/test.js") } */
+  module.exports = require('editions').requirePackage(__dirname, require, 'test.js')
+  ```
+
+1. Set the `package.json` property `scripts.test` to run our `test.js` loader
+
+  ``` json
+  {
+    "scripts": {
+      "test": "node --harmony ./test.js"
     }
   }
   ```
