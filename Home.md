@@ -150,6 +150,7 @@ If producers want consumers to automatically load the best edition for their par
 1. Create a `index.js` loader script that uses this package's auto loader script:
 
   ``` javascript
+  'use strict'
   /** @type {typeof import("./source/index.js") } */
   module.exports = require('editions').requirePackage(__dirname, require)
   ```
@@ -168,6 +169,7 @@ If you also have a binary file like `some-edition/bin.js`, you can also autoload
 
   ``` javascript
   #!/usr/bin/env node
+  'use strict'
   /** @type {typeof import("./source/bin.js") } */
   module.exports = require('editions').requirePackage(__dirname, require, 'bin.js')
   ```
@@ -197,7 +199,7 @@ Or use the same technique as earlier:
 1. Create a `test.js` loader script that uses this package's auto loader script:
 
   ``` javascript
-  #!/usr/bin/env node
+  'use strict'
   /** @type {typeof import("./source/test.js") } */
   module.exports = require('editions').requirePackage(__dirname, require, 'test.js')
   ```
