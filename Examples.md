@@ -41,6 +41,8 @@ package.json:
 index.js:
 
 ``` javascript
+'use strict'
+/** @type {typeof import("./source/index.js") } */
 module.exports = require('editions').requirePackage(__dirname, require)
 ```
 
@@ -93,6 +95,8 @@ package.json:
 index.js:
 
 ``` javascript
+'use strict'
+/** @type {typeof import("./source/index.js") } */
 module.exports = require('editions').requirePackage(__dirname, require)
 ```
 
@@ -108,7 +112,6 @@ package.json:
   }
 }
 ```
-
 
 
 ## CoffeeScript + Require
