@@ -1,4 +1,4 @@
-Here are syntaxes that people have used.
+Here are tags that people have used.
 
 ## Languages
 
