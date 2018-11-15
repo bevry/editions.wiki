@@ -102,19 +102,50 @@ Not convinced? Here is a precise comparison between the options that have been p
 
 An edition is each copy of your code for each environment you wish to target. For instance, your source code is your source edition, which could make use of the latest development techniques to save you time. You could then compile your source code into another edition to work with a more broader set of environments than just the latest ones.
 
-Editions go inside the `editions` property of your `package.json` file, which is an array. Each edition is an object that contains an `entry` property at the minimum, and then an optional `syntaxes` array of properties about that edition, it can also include an optional `description` property describing that edition. A package can include as many editions as it wishes.
+Editions go inside the `editions` property of your `package.json` file, which is an array. Each edition is an object that contains an `entry` property at the minimum, and then an optional `tags` array of properties about that edition, it can also include an optional `description` property describing that edition. A package can include as many editions as it wishes.
 
 ``` json
 {
   "editions": [
     {
-      "description": "Source + ESNext + Require + Flow Type Comments",
-      "entry": "source/index.js",
-      "syntaxes": ["javascript", "esnext", "require", "arrows", "const", "let", "destructuring", "flow type comments"]
-    }, {
-      "description": "Babel Compiled + ES2015 + Require",
-      "entry": "es2015/index.js",
-      "syntaxes": ["javascript", "es2015", "require"]
+      "description": "esnext source code with require for modules",
+      "directory": "source",
+      "entry": "index.js",
+      "tags": [
+        "javascript",
+        "esnext",
+        "require"
+      ],
+      "engines": {
+        "node": ">=6",
+        "browsers": false
+      }
+    },
+    {
+      "description": "esnext compiled for browsers with require for modules",
+      "directory": "edition-browsers",
+      "entry": "index.js",
+      "tags": [
+        "javascript",
+        "require"
+      ],
+      "engines": {
+        "node": false,
+        "browsers": "defaults"
+      }
+    },
+    {
+      "description": "esnext compiled for node.js >=0.8 with require for modules",
+      "directory": "edition-node-0.8",
+      "entry": "index.js",
+      "tags": [
+        "javascript",
+        "require"
+      ],
+      "engines": {
+        "node": true,
+        "browsers": false
+      }
     }
   ]
 }
@@ -122,9 +153,11 @@ Editions go inside the `editions` property of your `package.json` file, which is
 
 Editions are listed in descending order of preference. The most preferred edition to be loaded should be the first, which should be your source code.
 
-[Available syntaxes.](https://github.com/bevry/editions/wiki/Syntaxes)
+[Available tags.](https://github.com/bevry/editions/wiki/Tags)
 
 [Example edition setups.](https://github.com/bevry/editions/wiki/Examples)
+
+[View the latest Edition specification.](http://master.editions.bevry.surge.sh/docs/global.html#Edition)
 
 
 ## Consuming Editions
@@ -137,7 +170,7 @@ If producers only want one edition to be used by default, they can specify the d
 
 ``` json
 {
-  "main": "es2015/index.js"
+  "main": "edition-node-0.8/index.js"
 }
 ```
 
@@ -229,7 +262,7 @@ No special configuration is needed for things like browserify, webpack, and roll
 
 ## Displaying Editions
 
-If producers wish to inform consumers of the editions they provide, they can utilise [projectz](https://github.com/bevry/projectz) to turn `<!-- INSTALL -->` within your `README.md` into information about your editions. For the example earlier, it would look something like:
+If producers wish to inform consumers of the editions they provide, they can utilise [projectz](https://github.com/bevry/projectz) to turn `<!-- INSTALL -->` within your `README.md` into information about your editions. Which would produce readme output similar to:
 
 > ## Editions
 > 
@@ -248,10 +281,14 @@ Or when utilising the autoloader:
 
 ## More?
 
-[Check out existing packages that use the official autoloader.](https://www.npmjs.com/browse/depended/editions)
+[View the latest Edition specification.](http://master.editions.bevry.surge.sh/docs/global.html#Edition)
+
+[View the latest Autoloader API Documentation.](http://master.editions.bevry.surge.sh/docs/)
+
+[Check out existing packages that use the official Autoloader.](https://www.npmjs.com/browse/depended/editions)
 
 [Check out how editions fits in with existing fields and bundlers such as rollup.](https://github.com/bevry/editions/wiki/Fields)
 
 [Check out some example editions setups for your inspiration.](https://github.com/bevry/editions/wiki/Examples)
 
-[Check out syntaxes that people are already utilising for their editions.](https://github.com/bevry/editions/wiki/Syntaxes)
+[Check out tag that people are already utilising for their editions.](https://github.com/bevry/editions/wiki/Tags)
