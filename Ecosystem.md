@@ -1,1 +1,1 @@
-Moved to https://gitbook.bevry.me/editions/ecosystem
+Moved to https://gitbook.bevry.me/editions/
