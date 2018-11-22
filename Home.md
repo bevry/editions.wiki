@@ -1,1 +1,1 @@
-Moved to https://gitbook.bevry.me/editions/
+Moved to https://editions.bevry.me
